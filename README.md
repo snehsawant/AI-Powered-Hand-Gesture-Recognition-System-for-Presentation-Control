@@ -63,10 +63,9 @@ python -V
 
 ```bash
 git clone https://github.com/snehsawant/AI-Powered-Hand-Gesture-Recognition-System-for-Presentation-Control.git
-
 cd AI-Powered-Hand-Gesture-Recognition-System-for-Presentation-Control
 ```
-```
+
 
 ---
 
