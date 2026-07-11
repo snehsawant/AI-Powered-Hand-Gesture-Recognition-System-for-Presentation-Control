@@ -1,89 +1,70 @@
 # 🤖 AI-Powered Hand Gesture Recognition System for Presentation Control
 
-Control your Google Slides presentations using hand gestures through your laptop camera using Computer Vision and AI.
-
-This project uses:
-
-* OpenCV
-* MediaPipe
-* PyAutoGUI
-
-to detect hand gestures and convert them into presentation controls like:
-
-* Next Slide
-* Previous Slide
-* Start Presentation
-* Exit Presentation
+Control your **Google Slides presentations** using real-time **hand gestures** through your laptop camera. This project leverages **Computer Vision** and **AI** to provide a touchless presentation experience using **OpenCV**, **MediaPipe**, and **PyAutoGUI**.
 
 ---
 
-# 🚀 Features
+## 🚀 Features
 
-✅ Control Google Slides using gestures
-✅ Real-time hand tracking using AI
-✅ Works directly from laptop webcam
-✅ No additional hardware required
-✅ Beginner-friendly AI + Computer Vision project
-
----
-
-# 🧠 Gesture Controls
-
-| Gesture          | Action          |
-| ---------------- | --------------- |
-| ✋ Open Palm      | Next Slide      |
-| 🤟 Three Fingers | Previous Slide  |
-| ✌️ Two Fingers   | Start Slideshow |
-| ✊ Fist           | Exit Slideshow  |
+- ✅ Touchless presentation control using hand gestures
+- ✅ Real-time hand tracking with MediaPipe
+- ✅ Works directly with a laptop webcam
+- ✅ No additional hardware required
+- ✅ Beginner-friendly Computer Vision & AI project
 
 ---
 
-# 🛠️ Technologies Used
+## 🧠 Gesture Controls
 
-* Python
-* OpenCV
-* MediaPipe
-* PyAutoGUI
+| Gesture | Action |
+|----------|--------|
+| ✋ Open Palm | Next Slide |
+| 🤟 Three Fingers | Previous Slide |
+| ✌️ Two Fingers | Start Slideshow |
+| ✊ Closed Fist | Exit Slideshow |
 
 ---
 
-# 📦 Installation
+## 🛠️ Technologies Used
 
-## Step 0 - Ensure Python is installed
+- Python
+- OpenCV
+- MediaPipe
+- PyAutoGUI
 
-For Linux and Mac system, please use `python3` instead of `python` in the commands below </br>
+---
 
-Check if python is installed and available in your system PATH on VSCode Terminal (Terminal → New Terminal):
+## 📦 Installation
+
+### Step 1: Verify Python Installation
+
 ```bash
-python -V
+python --version
 ```
 
----
-## Step 1 — Download the code
+> **Note:** On Linux and macOS, use `python3` instead of `python` if required.
+
+### Step 2: Clone the Repository
 
 ```bash
 git clone https://github.com/snehsawant/AI-Powered-Hand-Gesture-Recognition-System-for-Presentation-Control.git
+
 cd AI-Powered-Hand-Gesture-Recognition-System-for-Presentation-Control
 ```
 
-
----
-
-## Step 2 — Install Dependencies
+### Step 3: Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-## Step 3 — Download Hand Landmarker Model
+### Step 4: Download the Hand Landmarker Model
 
 ```bash
 python setup_models.py
 ```
 
----
-
-# ▶️ Run the App
+### Step 5: Run the Application
 
 ```bash
 python main.py
@@ -91,129 +72,121 @@ python main.py
 
 ---
 
-# 💻 macOS Permission Setup
+## 🎯 How to Use
 
-For keyboard control to work on macOS:
+1. Open **Google Slides** in your browser.
+2. Start the slideshow.
+3. Run the application.
+4. Show the supported hand gestures in front of the webcam.
+5. Control your presentation hands-free.
 
-Go to:
+---
 
-System Settings → Privacy & Security
+## 📂 Project Structure
 
-Enable permissions for:
+```text
+AI-Powered-Hand-Gesture-Recognition-System-for-Presentation-Control/
+│
+├── .gitignore
+├── LICENSE
+├── README.md
+├── main.py
+├── requirements.txt
+├── setup_models.py
+├── models/
+│   └── hand_landmarker.task
+└── tests/
+```
 
-* Accessibility
-* Input Monitoring
+---
+
+## 🧩 How It Works
+
+```
+Webcam
+   │
+   ▼
+OpenCV
+   │
+   ▼
+MediaPipe Hand Tracking
+   │
+   ▼
+Gesture Recognition
+   │
+   ▼
+PyAutoGUI
+   │
+   ▼
+Google Slides Control
+```
+
+---
+
+## 💻 macOS Permissions
+
+For keyboard automation to work on macOS, enable the following permissions:
+
+- Accessibility
+- Input Monitoring
 
 Allow access for:
 
-* Terminal
-  OR
-* VS Code
-  OR
-* PyCharm
-
-Without these permissions, the app cannot control Google Slides.
+- Terminal
+- VS Code
+- PyCharm
 
 ---
 
-# 🎯 How to Use
+## 🔮 Future Improvements
 
-1. Open Google Slides in Chrome
-2. Start slideshow mode
-3. Run the Python application
-4. Show gestures in front of webcam
-5. Control slides hands-free
-
----
-
-# 📂 Project Structure
-
-```bash
-gesture-control/
-│
-├── .gitignore
-├── main.py
-├── README.md
-├── requirements.txt
-├── setup_models.py
-└── models/
-    └── hand_landmarker.task
-```
+- Swipe gesture recognition
+- Gesture-based laser pointer
+- Volume control
+- Zoom gestures
+- Custom gesture mapping
+- Multi-hand support
 
 ---
 
-# 📜 requirements.txt
+## 🎓 Learning Outcomes
 
-```txt
-mediapipe==0.10.35
-opencv-python>=4.8.0
-pyautogui>=0.9.54
-```
+This project demonstrates practical knowledge of:
 
----
-
-# 🧩 How It Works
-
-The application:
-
-1. Captures webcam feed using OpenCV
-2. Detects hand landmarks using MediaPipe
-3. Identifies finger positions
-4. Maps gestures to keyboard shortcuts
-5. Uses PyAutoGUI to control Google Slides
+- Computer Vision
+- Hand Gesture Recognition
+- Human-Computer Interaction (HCI)
+- Real-Time Video Processing
+- Python Automation
+- MediaPipe Framework
 
 ---
 
-# 🔮 Future Improvements
+## 📸 Demo
 
-* Swipe gesture recognition
-* Gesture-based laser pointer
-* Volume control
-* Zoom gestures
-* AI-powered custom gesture training
-* Multi-hand support
+> Add screenshots or a GIF of the application here.
 
 ---
 
-# 🎓 Learning Outcomes
+## ⚠️ Notes
 
-This project helps students understand:
-
-* Computer Vision
-* AI-based gesture recognition
-* Human Computer Interaction (HCI)
-* Real-time webcam processing
-* Automation using Python
+- Ensure good lighting conditions.
+- Keep your hand clearly visible to the webcam.
+- Avoid cluttered backgrounds.
+- Maintain a moderate distance from the camera for better accuracy.
 
 ---
 
-# 📸 Demo Idea
+## 📄 License
 
-Use this project during:
-
-* AI Workshops
-* Hackathons
-* College Tech Fests
-* Computer Vision Sessions
-* Smart Classroom Demonstrations
+This project is licensed under the **MIT License**.
 
 ---
 
-# ⚠️ Notes
+## 👨‍💻 Author
 
-* Ensure good lighting conditions
-* Keep hand visible to webcam
-* Avoid cluttered backgrounds for better detection
-* Works best at moderate camera distance
+**Sneh Sawant**
 
----
+Artificial Intelligence & Data Science Engineering Student
 
-# Live MediaPipe 
-![MediaPipe Hand Tracking Demo](https://google-ai-edge.github.io/mediapipe-samples-web/#/vision/hand_landmarker)
-![Google AI Media Pipe] (https://ai.google.dev/edge/mediapipe/solutions/guide)
-
----
-
-# 👨‍💻 Built With AI + Computer Vision
-
-A futuristic interaction system powered by hand tracking and real-time gesture recognition.
+⭐ If you found this project useful, consider starring the repository.
