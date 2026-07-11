@@ -62,7 +62,7 @@ python -V
 ## Step 1 — Download the code
 
 ```bash
-https://github.com/shivam-kotwalia/gesture-control/archive/refs/heads/main.zip
+https://github.com/snehsawant/AI-Powered-Hand-Gesture-Recognition-System-for-Presentation-Control.git
 ```
 
 ---
